@@ -57365,7 +57365,9 @@
       },
       "properties": {
         "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
         "capacity": "3",
+        "covered": "no",
         "@id": "node/12683881566",
         "@type": "node"
       }
@@ -97454,6 +97456,41 @@
         "amenity": "bicycle_parking",
         "covered": "no",
         "@id": "node/14400824634",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.3504716,
+          42.4601361
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "capacity": "10",
+        "covered": "no",
+        "@id": "node/14403147901",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0726926,
+          42.3396191
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "covered": "no",
+        "@id": "node/14403692169",
         "@type": "node"
       }
     },
