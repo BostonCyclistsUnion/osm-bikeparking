@@ -1,5 +1,5 @@
 // Output format: JSON with 30 second timeout
-[out:json][timeout:30];
+[out:json][timeout:30][maxsize:3000000];
 
 // Define search area using an OSM relation ID
 // Find relation IDs at https://nominatim.openstreetmap.org
