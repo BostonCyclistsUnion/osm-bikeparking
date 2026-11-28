@@ -13,7 +13,7 @@ def locate():
     pts = geopandas.read_file('data_bikeParking.geojson')
     city = geopandas.read_file('data_cities.geojson')
     hood = geopandas.read_file('data_neighborhoods.geojson')
-    council = geopandas.read_file('data_council_boston.json')
+    council = geopandas.read_file('data_council_boston.geojson')
 
     # Pre-process city data
     city['population'] = city['population'].str.replace(r'\D', '', regex=True).astype(float) # Remove non-digit values from populations, e.g. commas
