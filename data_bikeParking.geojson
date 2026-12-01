@@ -29946,40 +29946,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.297117,
-          42.2959518
-        ]
-      },
-      "properties": {
-        "amenity": "bicycle_parking",
-        "bicycle_parking": "wall_loops",
-        "capacity": "7",
-        "@id": "node/9923328388",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -71.2969076,
-          42.2958572
-        ]
-      },
-      "properties": {
-        "amenity": "bicycle_parking",
-        "bicycle_parking": "wall_loops",
-        "capacity": "6",
-        "@id": "node/9923328389",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -71.296809,
           42.2961357
         ]
@@ -97670,6 +97636,21 @@
         "amenity": "bicycle_parking",
         "covered": "no",
         "@id": "node/14431179671",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0308563,
+          42.3384199
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "@id": "node/14434459801",
         "@type": "node"
       }
     },
