@@ -50270,7 +50270,7 @@
         "lit": "yes",
         "operator": "City of Boston",
         "operator:type": "public",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3A3_bike_stands_in_Fenway.jpg",
+        "wikimedia_commons": "File:3 bike stands in Fenway.jpg",
         "@id": "node/12148073754",
         "@type": "node"
       }
@@ -50333,7 +50333,7 @@
         "lit": "yes",
         "operator": "City of Boston",
         "operator:type": "public",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3A3_bike_stands_on_Brookline_Av.png",
+        "wikimedia_commons": "File:3 bike stands on Brookline Av.png",
         "@id": "node/12148103150",
         "@type": "node"
       }
@@ -50357,7 +50357,7 @@
         "image": "https://commons.wikimedia.org/wiki/File%3A3_bike_stands_on_Brookline_Av.png",
         "operator": "Coty of Boston",
         "operator:type": "public",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3A3_bike_stands_on_Brookline_Av.png",
+        "wikimedia_commons": "File:3 bike stands on Brookline Av.png",
         "@id": "node/12148112308",
         "@type": "node"
       }
@@ -50384,7 +50384,7 @@
         "lit": "yes",
         "operator": "City of Boston",
         "operator:type": "public",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3A3_bike_stands_in_Fenway.jpg",
+        "wikimedia_commons": "File:3 bike stands in Fenway.jpg",
         "@id": "node/12148113160",
         "@type": "node"
       }
@@ -50447,7 +50447,7 @@
         "lit": "yes",
         "operator": "City of Boston",
         "operator:type": "public",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3A3_bike_stands_on_Brookline_Av.png",
+        "wikimedia_commons": "File:3 bike stands on Brookline Av.png",
         "@id": "node/12148114072",
         "@type": "node"
       }
@@ -50474,7 +50474,7 @@
         "lit": "yes",
         "operator": "City of Boston",
         "operator:type": "public",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3A3_bike_stands_in_Fenway.jpg",
+        "wikimedia_commons": "File:3 bike stands in Fenway.jpg",
         "@id": "node/12148115079",
         "@type": "node"
       }
