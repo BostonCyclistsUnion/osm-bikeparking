@@ -5012,8 +5012,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.1153976,
-          42.3073756
+          -71.1153865,
+          42.3073759
         ]
       },
       "properties": {
@@ -5034,8 +5034,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.1154089,
-          42.307485
+          -71.1154258,
+          42.3074803
         ]
       },
       "properties": {
@@ -38707,8 +38707,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.114675,
-          42.305687
+          -71.1146667,
+          42.3056875
         ]
       },
       "properties": {
@@ -39125,8 +39125,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.1154464,
-          42.3082691
+          -71.1154567,
+          42.3082679
         ]
       },
       "properties": {
@@ -39391,8 +39391,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.114204,
-          42.3147446
+          -71.1141964,
+          42.3147438
         ]
       },
       "properties": {
@@ -39413,8 +39413,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.1103244,
-          42.3210907
+          -71.1103125,
+          42.3210863
         ]
       },
       "properties": {
@@ -39435,8 +39435,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.1102981,
-          42.3211271
+          -71.1102824,
+          42.3211223
         ]
       },
       "properties": {
@@ -57475,6 +57475,8 @@
       "properties": {
         "amenity": "bicycle_parking",
         "bicycle_parking": "rack",
+        "capacity": "5",
+        "covered": "no",
         "@id": "node/12691507602",
         "@type": "node"
       }
@@ -57491,6 +57493,8 @@
       "properties": {
         "amenity": "bicycle_parking",
         "bicycle_parking": "bollard",
+        "capacity": "1",
+        "covered": "no",
         "@id": "node/12691507603",
         "@type": "node"
       }
@@ -68484,8 +68488,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.1156422,
-          42.3099043
+          -71.1156616,
+          42.3099014
         ]
       },
       "properties": {
@@ -68506,8 +68510,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.1155533,
-          42.3098873
+          -71.1155448,
+          42.3098747
         ]
       },
       "properties": {
@@ -68528,8 +68532,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.1148074,
-          42.3107047
+          -71.1147911,
+          42.3106984
         ]
       },
       "properties": {
@@ -68550,8 +68554,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.114222,
-          42.3118521
+          -71.1142101,
+          42.3118461
         ]
       },
       "properties": {
@@ -68617,8 +68621,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.114021,
-          42.3143074
+          -71.1140107,
+          42.3143062
         ]
       },
       "properties": {
@@ -68639,8 +68643,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.1142102,
-          42.3143174
+          -71.1141983,
+          42.3143154
         ]
       },
       "properties": {
@@ -68661,8 +68665,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.1133128,
-          42.3169834
+          -71.1133014,
+          42.3169766
         ]
       },
       "properties": {
@@ -68683,8 +68687,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.1119064,
-          42.3193022
+          -71.1119097,
+          42.3193094
         ]
       },
       "properties": {
@@ -68705,8 +68709,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.1119153,
-          42.3192894
+          -71.1119229,
+          42.3192902
         ]
       },
       "properties": {
@@ -68727,8 +68731,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.1097872,
-          42.3217779
+          -71.109772,
+          42.3217715
         ]
       },
       "properties": {
@@ -68753,8 +68757,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.1102594,
-          42.3215556
+          -71.1102502,
+          42.321554
         ]
       },
       "properties": {
@@ -68775,8 +68779,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.1102686,
-          42.3215411
+          -71.1102599,
+          42.3215355
         ]
       },
       "properties": {
@@ -68797,8 +68801,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.1110106,
-          42.320496
+          -71.1109987,
+          42.3204904
         ]
       },
       "properties": {
@@ -68819,8 +68823,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.110998,
-          42.3205105
+          -71.1109877,
+          42.3205073
         ]
       },
       "properties": {
@@ -68841,8 +68845,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.1109802,
-          42.3205308
+          -71.1109693,
+          42.320524
         ]
       },
       "properties": {
@@ -97856,6 +97860,24 @@
         "capacity": "2",
         "covered": "no",
         "@id": "node/14454513901",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.5286329,
+          42.3926013
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "covered": "no",
+        "@id": "node/14456501811",
         "@type": "node"
       }
     },
