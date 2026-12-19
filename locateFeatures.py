@@ -38,12 +38,10 @@ def locate():
     city = city.rename(columns={'name': 'city'})
     city['population'] = city['population'].fillna(-1)
     city = city.astype({"population": "int"})
-    # city['area_sqmi'] = city.to_crs(CRS).area * AREA_CONVERT # https://spatialreference.org/ref/epsg/2805/
     city = calc_area(city)
 
     # Pre-process neighborhood data
     hood = hood.rename(columns={'name': 'neighborhood'})
-    # hood['area_sqmi'] = hood.to_crs(CRS).area * AREA_CONVERT # https://spatialreference.org/ref/epsg/2805/
     hood = calc_area(hood)
 
     hoodCentroid = hood[['neighborhood', 'geometry']]
@@ -51,10 +49,8 @@ def locate():
     hoodCentroid = hoodCentroid.sjoin(city[['city','geometry']], how='inner', predicate='intersects')
     hoodCentroid = hoodCentroid.set_index('neighborhood')
     hood = hood.join(hoodCentroid['city'], on='neighborhood')
-    # hood = hood.join(hoodCentroid['city'], on='neighborhood', lsuffix='suf')
 
     # Pre-process city council districts data
-    # council['area_sqmi'] = council.to_crs(CRS).area * AREA_CONVERT # https://spatialreference.org/ref/epsg/2805/
     council = calc_area(council)
 
     # Pre-process bike parking data
@@ -136,5 +132,5 @@ def update_data():
     print('Updated all OSM data!')
 
 if __name__ == "__main__":
-    # update_data()
+    update_data()
     locate()
