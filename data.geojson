@@ -588,6 +588,8 @@
       },
       "properties": {
         "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "covered": "no",
         "@id": "node/986669855",
         "@type": "node"
       }
@@ -801,7 +803,9 @@
       },
       "properties": {
         "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
         "check_date": "2024-05-04",
+        "covered": "no",
         "@id": "node/1367977888",
         "@type": "node"
       }
@@ -1960,14 +1964,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.0984757,
-          42.3870743
+          -71.0985738,
+          42.3869546
         ]
       },
       "properties": {
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
-        "capacity": "2",
+        "capacity": "4",
         "check_date": "2022-05-15",
         "covered": "no",
         "@id": "node/1831648522",
@@ -2121,6 +2125,7 @@
       },
       "properties": {
         "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
         "capacity": "10",
         "check_date": "2026-04-17",
         "covered": "no",
@@ -3769,6 +3774,11 @@
       },
       "properties": {
         "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "capacity": "9",
+        "check_date": "2026-10-09",
+        "check_date:capacity": "2026-10-09",
+        "covered": "no",
         "@id": "node/2784116933",
         "@type": "node"
       }
@@ -3784,6 +3794,11 @@
       },
       "properties": {
         "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "10",
+        "check_date": "2026-10-09",
+        "check_date:capacity": "2026-10-09",
+        "covered": "no",
         "@id": "node/2784121936",
         "@type": "node"
       }
@@ -5045,6 +5060,8 @@
       "properties": {
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
+        "capacity": "8",
+        "covered": "no",
         "@id": "node/4036961962",
         "@type": "node"
       }
@@ -6508,6 +6525,9 @@
       },
       "properties": {
         "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "check_date": "2026-10-10",
+        "covered": "no",
         "@id": "node/4363326061",
         "@type": "node"
       }
@@ -6723,7 +6743,7 @@
         "access": "yes",
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
-        "capacity": "6",
+        "capacity": "4",
         "covered": "no",
         "@id": "node/4416151001",
         "@type": "node"
@@ -10641,6 +10661,7 @@
       "properties": {
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
+        "capacity": "4",
         "covered": "no",
         "@id": "node/6124562839",
         "@type": "node"
@@ -17096,8 +17117,8 @@
       },
       "properties": {
         "amenity": "bicycle_parking",
-        "bicycle_parking": "hoop;stands",
-        "capacity": "5;10",
+        "bicycle_parking": "stands",
+        "capacity": "10",
         "covered": "no",
         "fee": "no",
         "@id": "node/8693727206",
@@ -19172,6 +19193,9 @@
       },
       "properties": {
         "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "covered": "no",
         "@id": "node/9217509502",
         "@type": "node"
       }
@@ -20634,6 +20658,8 @@
       },
       "properties": {
         "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "16",
         "covered": "no",
         "fee": "no",
         "@id": "node/9627871424",
@@ -20705,24 +20731,6 @@
         "covered": "no",
         "fee": "no",
         "@id": "node/9627871428",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -71.1158556,
-          42.4068522
-        ]
-      },
-      "properties": {
-        "amenity": "bicycle_parking",
-        "bicycle_parking": "loops",
-        "covered": "no",
-        "fee": "no",
-        "@id": "node/9627871429",
         "@type": "node"
       }
     },
@@ -24894,6 +24902,7 @@
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
         "capacity": "4",
+        "covered": "no",
         "@id": "node/9853708070",
         "@type": "node"
       }
@@ -25051,6 +25060,7 @@
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
         "capacity": "2",
+        "covered": "no",
         "@id": "node/9853708084",
         "@type": "node"
       }
@@ -25102,6 +25112,7 @@
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
         "capacity": "2",
+        "covered": "no",
         "@id": "node/9853708087",
         "@type": "node"
       }
@@ -25119,6 +25130,7 @@
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
         "capacity": "2",
+        "covered": "no",
         "@id": "node/9853708088",
         "@type": "node"
       }
@@ -25644,6 +25656,7 @@
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
         "capacity": "5",
+        "covered": "no",
         "@id": "node/9854377286",
         "@type": "node"
       }
@@ -26290,6 +26303,7 @@
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
         "capacity": "10",
+        "covered": "no",
         "@id": "node/9854421959",
         "@type": "node"
       }
@@ -26307,6 +26321,7 @@
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
         "capacity": "40",
+        "covered": "no",
         "@id": "node/9854421960",
         "@type": "node"
       }
@@ -26947,6 +26962,7 @@
         "amenity": "bicycle_parking",
         "bicycle_parking": "bollard",
         "capacity": "2",
+        "covered": "no",
         "@id": "node/9854755617",
         "@type": "node"
       }
@@ -26964,6 +26980,7 @@
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
         "capacity": "8",
+        "covered": "no",
         "@id": "node/9854755618",
         "@type": "node"
       }
@@ -27793,6 +27810,7 @@
       },
       "properties": {
         "amenity": "bicycle_parking",
+        "covered": "no",
         "@id": "node/9856980227",
         "@type": "node"
       }
@@ -28804,6 +28822,7 @@
         "amenity": "bicycle_parking",
         "bicycle_parking": "rack",
         "capacity": "7",
+        "covered": "no",
         "@id": "node/9871290748",
         "@type": "node"
       }
@@ -29900,6 +29919,7 @@
         "amenity": "bicycle_parking",
         "bicycle_parking": "bollard",
         "capacity": "2",
+        "covered": "no",
         "@id": "node/9923328386",
         "@type": "node"
       }
@@ -29917,6 +29937,7 @@
         "amenity": "bicycle_parking",
         "bicycle_parking": "bollard",
         "capacity": "2",
+        "covered": "no",
         "@id": "node/9923328387",
         "@type": "node"
       }
@@ -32159,8 +32180,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.1047161,
-          42.360382
+          -71.104746,
+          42.3603616
         ]
       },
       "properties": {
@@ -33004,6 +33025,7 @@
       "properties": {
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
+        "capacity": "10",
         "covered": "no",
         "fee": "no",
         "@id": "node/10134513600",
@@ -37077,24 +37099,6 @@
         "capacity": "2",
         "covered": "no",
         "@id": "node/10968290152",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -71.0553606,
-          42.3629979
-        ]
-      },
-      "properties": {
-        "amenity": "bicycle_parking",
-        "bicycle_parking": "stands",
-        "capacity": "2",
-        "covered": "no",
-        "@id": "node/10968290153",
         "@type": "node"
       }
     },
@@ -42703,6 +42707,8 @@
       },
       "properties": {
         "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "18",
         "covered": "no",
         "fee": "no",
         "operator": "MBTA",
@@ -43109,26 +43115,6 @@
         "covered": "no",
         "operator:type": "public",
         "@id": "node/11447067263",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -71.119587,
-          42.3847231
-        ]
-      },
-      "properties": {
-        "access": "yes",
-        "amenity": "bicycle_parking",
-        "bicycle_parking": "stands",
-        "capacity": "2",
-        "covered": "no",
-        "operator:type": "public",
-        "@id": "node/11447067264",
         "@type": "node"
       }
     },
@@ -53428,7 +53414,7 @@
       "properties": {
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
-        "capacity": "8",
+        "capacity": "6",
         "covered": "no",
         "@id": "node/12259623927",
         "@type": "node"
@@ -61824,8 +61810,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.0806374,
-          42.3932813
+          -71.0807949,
+          42.3933519
         ]
       },
       "properties": {
@@ -64642,9 +64628,15 @@
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
         "capacity": "4",
+        "colour": "black",
         "covered": "no",
         "fee": "no",
+        "image": "https://commons.wikimedia.org/wiki/File%3A2_lollypop_bike_stands_in_Rozzie_center.jpg",
+        "indoor": "no",
+        "lit": "yes",
+        "operator": "City of Boston",
         "operator:type": "public",
+        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3A2_lollypop_bike_stands_in_Rozzie_center.jpg",
         "@id": "node/13016366632",
         "@type": "node"
       }
@@ -65062,9 +65054,15 @@
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
         "capacity": "4",
+        "colour": "black",
         "covered": "no",
         "fee": "no",
+        "image": "https://commons.wikimedia.org/wiki/File%3A2_Black_lollypop_bike_racks.jpg",
+        "indoor": "no",
+        "lit": "yes",
+        "operator": "City of Boston",
         "operator:type": "public",
+        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3A2_Black_lollypop_bike_racks.jpg",
         "@id": "node/13016403264",
         "@type": "node"
       }
@@ -65083,9 +65081,14 @@
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
         "capacity": "2",
+        "colour": "black",
         "covered": "no",
         "fee": "no",
+        "image": "https://commons.wikimedia.org/wiki/File%3ALollypop_bike_rack_in_front_of_Dunkin.jpg",
+        "indoor": "no",
+        "lit": "yes",
         "operator:type": "public",
+        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3ALollypop_bike_rack_in_front_of_Dunkin.jpg",
         "@id": "node/13016403265",
         "@type": "node"
       }
@@ -65104,9 +65107,14 @@
         "amenity": "bicycle_parking",
         "bicycle_parking": "wall_loops",
         "capacity": "8",
+        "colour": "black",
         "covered": "no",
         "fee": "no",
-        "operator:type": "public",
+        "image": "https://commons.wikimedia.org/wiki/File%3ABike_rack_in_front_of_Target.jpg",
+        "indoor": "no",
+        "operator": "Target",
+        "operator:type": "private",
+        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3ABike_rack_in_front_of_Target.jpg",
         "@id": "node/13016403266",
         "@type": "node"
       }
@@ -68182,7 +68190,7 @@
         "fee": "no",
         "image": "https://commons.wikimedia.org/wiki/File%3A6_inverted_V_style_bike_stands.jpg",
         "indoor": "no",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3A6_inverted_V_style_bike_stands.jpg",
+        "wikimedia_commons": "File:6 inverted V style bike stands.jpg",
         "@id": "node/13115432274",
         "@type": "node"
       }
@@ -68207,7 +68215,7 @@
         "fee": "no",
         "image": "https://commons.wikimedia.org/wiki/File%3A6_inverted_V_style_bike_stands.jpg",
         "indoor": "no",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3A6_inverted_V_style_bike_stands.jpg",
+        "wikimedia_commons": "File:6 inverted V style bike stands.jpg",
         "@id": "node/13115432275",
         "@type": "node"
       }
@@ -68232,7 +68240,7 @@
         "fee": "no",
         "image": "https://commons.wikimedia.org/wiki/File%3A6_inverted_V_style_bike_stands.jpg",
         "indoor": "no",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3A6_inverted_V_style_bike_stands.jpg",
+        "wikimedia_commons": "File:6 inverted V style bike stands.jpg",
         "@id": "node/13115432276",
         "@type": "node"
       }
@@ -68257,7 +68265,7 @@
         "fee": "no",
         "image": "https://commons.wikimedia.org/wiki/File%3A6_inverted_V_style_bike_stands.jpg",
         "indoor": "no",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3A6_inverted_V_style_bike_stands.jpg",
+        "wikimedia_commons": "File:6 inverted V style bike stands.jpg",
         "@id": "node/13115432277",
         "@type": "node"
       }
@@ -68282,7 +68290,7 @@
         "fee": "no",
         "image": "https://commons.wikimedia.org/wiki/File%3A6_inverted_V_style_bike_stands.jpg",
         "indoor": "no",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3A6_inverted_V_style_bike_stands.jpg",
+        "wikimedia_commons": "File:6 inverted V style bike stands.jpg",
         "@id": "node/13115432278",
         "@type": "node"
       }
@@ -68307,7 +68315,7 @@
         "fee": "no",
         "image": "https://commons.wikimedia.org/wiki/File%3A6_inverted_V_style_bike_stands.jpg",
         "indoor": "no",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3A6_inverted_V_style_bike_stands.jpg",
+        "wikimedia_commons": "File:6 inverted V style bike stands.jpg",
         "@id": "node/13115432279",
         "@type": "node"
       }
@@ -68398,7 +68406,7 @@
         "fee": "no",
         "image": "https://commons.wikimedia.org/wiki/File%3A3_staple_style_bike_stands_at_Curtis_Hall_in_Boston.jpg",
         "indoor": "no",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3A3_staple_style_bike_stands_at_Curtis_Hall_in_Boston.jpg",
+        "wikimedia_commons": "File:3 staple style bike stands at Curtis Hall in Boston.jpg",
         "@id": "node/13115432283",
         "@type": "node"
       }
@@ -68423,7 +68431,7 @@
         "fee": "no",
         "image": "https://commons.wikimedia.org/wiki/File%3A3_staple_style_bike_stands_at_Curtis_Hall_in_Boston.jpg",
         "indoor": "no",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3A3_staple_style_bike_stands_at_Curtis_Hall_in_Boston.jpg",
+        "wikimedia_commons": "File:3 staple style bike stands at Curtis Hall in Boston.jpg",
         "@id": "node/13115432284",
         "@type": "node"
       }
@@ -68448,7 +68456,7 @@
         "fee": "no",
         "image": "https://commons.wikimedia.org/wiki/File%3A3_staple_style_bike_stands_at_Curtis_Hall_in_Boston.jpg",
         "indoor": "no",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3A3_staple_style_bike_stands_at_Curtis_Hall_in_Boston.jpg",
+        "wikimedia_commons": "File:3 staple style bike stands at Curtis Hall in Boston.jpg",
         "@id": "node/13115432285",
         "@type": "node"
       }
@@ -68708,12 +68716,16 @@
       "properties": {
         "access": "yes",
         "amenity": "bicycle_parking",
-        "bicycle_parking": "bollard",
+        "bicycle_parking": "stands",
         "capacity": "2",
         "check_date": "2025-09-02",
         "colour": "black",
         "covered": "no",
         "fee": "no",
+        "indoor": "no",
+        "lit": "yes",
+        "operator": "City Of Boston",
+        "operator:type": "public",
         "@id": "node/13115483114",
         "@type": "node"
       }
@@ -69259,6 +69271,7 @@
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
         "capacity": "11",
+        "covered": "no",
         "@id": "node/13125443170",
         "@type": "node"
       }
@@ -70756,7 +70769,9 @@
       },
       "properties": {
         "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
         "capacity": "4",
+        "covered": "no",
         "@id": "node/13158509676",
         "@type": "node"
       }
@@ -70766,13 +70781,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -72.5200602,
-          42.3782466
+          -72.5200687,
+          42.3782395
         ]
       },
       "properties": {
         "amenity": "bicycle_parking",
-        "capacity": "4",
+        "bicycle_parking": "stands",
+        "capacity": "6",
         "@id": "node/13158560402",
         "@type": "node"
       }
@@ -71133,6 +71149,8 @@
       "properties": {
         "access": "yes",
         "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "covered": "no",
         "@id": "node/13174003488",
         "@type": "node"
       }
@@ -72099,6 +72117,7 @@
       },
       "properties": {
         "amenity": "bicycle_parking",
+        "covered": "no",
         "@id": "node/13194445425",
         "@type": "node"
       }
@@ -72396,7 +72415,7 @@
         "image": "https://commons.wikimedia.org/wiki/File%3A2_staple_style_bike_racks.jpg",
         "indoor": "no",
         "operator:type": "public",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3A2_staple_style_bike_racks.jpg",
+        "wikimedia_commons": "File:2 staple style bike racks.jpg",
         "@id": "node/13235849702",
         "@type": "node"
       }
@@ -73035,6 +73054,9 @@
       },
       "properties": {
         "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "covered": "no",
         "@id": "node/13271125028",
         "@type": "node"
       }
@@ -73066,6 +73088,9 @@
       },
       "properties": {
         "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "covered": "no",
         "@id": "node/13271165031",
         "@type": "node"
       }
@@ -76977,7 +77002,7 @@
         "indoor": "no",
         "lit": "yes",
         "operator:type": "public",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3A15_O_style_bike_racks_at_Forest_Hills.jpg",
+        "wikimedia_commons": "File:15 O style bike racks at Forest Hills.jpg",
         "@id": "node/13443802569",
         "@type": "node"
       }
@@ -78932,7 +78957,7 @@
         "image": "https://commons.wikimedia.org/wiki/File%3A8_staple_bike_racks_on_Washington_St.jpg",
         "indoor": "no",
         "operator:type": "private",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3A8_staple_bike_racks_on_Washington_St.jpg",
+        "wikimedia_commons": "File:8 staple bike racks on Washington St.jpg",
         "@id": "node/13653717716",
         "@type": "node"
       }
@@ -82341,6 +82366,9 @@
       },
       "properties": {
         "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "capacity": "0",
+        "covered": "no",
         "@id": "node/13778558740",
         "@type": "node"
       }
@@ -82531,7 +82559,7 @@
         "access": "yes",
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
-        "capacity": "8",
+        "capacity": "10",
         "covered": "no",
         "fee": "no",
         "@id": "node/13804671501",
@@ -90961,6 +90989,7 @@
       "properties": {
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
+        "capacity": "72",
         "covered": "yes",
         "@id": "node/14142699836",
         "@type": "node"
@@ -91385,7 +91414,7 @@
         "image": "https://commons.wikimedia.org/wiki/File%3AStaple_bike_rack_in_front_of_bus_stop.jpg",
         "indoor": "no",
         "operator:type": "public",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3AStaple_bike_rack_in_front_of_bus_stop.jpg",
+        "wikimedia_commons": "File:Staple bike rack in front of bus stop.jpg",
         "@id": "node/14156222934",
         "@type": "node"
       }
@@ -91409,7 +91438,7 @@
         "image": "https://commons.wikimedia.org/wiki/File%3AMetal_U_staple_bike_rack.jpg",
         "indoor": "no",
         "operator:type": "public",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3AMetal_U_staple_bike_rack.jpg",
+        "wikimedia_commons": "File:Metal U staple bike rack.jpg",
         "@id": "node/14156222935",
         "@type": "node"
       }
@@ -93215,7 +93244,7 @@
         "lit": "yes",
         "operator": "City of Boston",
         "operator:type": "public",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3ABike_rack_in_front_of_barbershop.jpg",
+        "wikimedia_commons": "File:Bike rack in front of barbershop.jpg",
         "@id": "node/14250156872",
         "@type": "node"
       }
@@ -93242,7 +93271,7 @@
         "lit": "yes",
         "operator": "City of Boston",
         "operator:type": "public",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3ABike_stand_in_front_of_nail_salon.jpg",
+        "wikimedia_commons": "File:Bike stand in front of nail salon.jpg",
         "@id": "node/14250156873",
         "@type": "node"
       }
@@ -93269,7 +93298,7 @@
         "lit": "no",
         "operator": "City of Boston",
         "operator:type": "public",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3ABench_in_front_of_post_office.jpg",
+        "wikimedia_commons": "File:Bench in front of post office.jpg",
         "@id": "node/14250156875",
         "@type": "node"
       }
@@ -93311,7 +93340,7 @@
         "indoor": "no",
         "operator": "CommonWealth Kitchen",
         "operator:type": "private",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3ABike_rack_%2882740%29.jpg",
+        "wikimedia_commons": "File:Bike rack (82740).jpg",
         "@id": "node/14250376543",
         "@type": "node"
       }
@@ -93337,7 +93366,7 @@
         "indoor": "no",
         "operator": "Boston Public schools",
         "operator:type": "public",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3AWave_bicycle_rack_at_night.jpg",
+        "wikimedia_commons": "File:Wave bicycle rack at night.jpg",
         "@id": "node/14250376546",
         "@type": "node"
       }
@@ -93363,7 +93392,7 @@
         "indoor": "no",
         "operator": "Boston Public Schools",
         "operator:type": "public",
-        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3A2_Black_Wave_bike_racks.jpg",
+        "wikimedia_commons": "File:2 Black Wave bike racks.jpg",
         "@id": "node/14250376547",
         "@type": "node"
       }
@@ -93380,6 +93409,2221 @@
       "properties": {
         "amenity": "bicycle_parking",
         "@id": "node/14253708473",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.5897241,
+          42.5621238
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "capacity": "8",
+        "covered": "no",
+        "@id": "node/14262147279",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.5897125,
+          42.56081
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "capacity": "8",
+        "covered": "no",
+        "@id": "node/14262161084",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1097306,
+          42.3221155
+        ]
+      },
+      "properties": {
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "colour": "teal",
+        "covered": "no",
+        "fee": "no",
+        "image": "https://commons.wikimedia.org/wiki/File%3ATeal_colored_art_bike_rack.jpg",
+        "indoor": "no",
+        "lit": "yes",
+        "operator:type": "public",
+        "wikimedia_commons": "File:Teal colored art bike rack.jpg",
+        "@id": "node/14266203006",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.5190825,
+          42.3761039
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "covered": "no",
+        "@id": "node/14267704588",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0964785,
+          42.3801148
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14270440674",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0965321,
+          42.3801638
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14270440675",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.5268104,
+          42.3846318
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "12",
+        "covered": "no",
+        "@id": "node/14271779069",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.5257497,
+          42.3851229
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "covered": "no",
+        "@id": "node/14271915410",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.3097282,
+          42.3042653
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "@id": "node/14274756462",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.3095576,
+          42.3043281
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "@id": "node/14274756463",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1649323,
+          42.3950065
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "@id": "node/14274872274",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.2130769,
+          42.4055236
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "20",
+        "covered": "no",
+        "@id": "node/14274872297",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1962174,
+          42.4001386
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "11",
+        "covered": "no",
+        "@id": "node/14275011439",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1958478,
+          42.3998059
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "5",
+        "covered": "no",
+        "@id": "node/14275013905",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1235038,
+          42.3956798
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14275337704",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.5200461,
+          42.3773053
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14277724609",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.5194853,
+          42.3755163
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "14",
+        "covered": "no",
+        "@id": "node/14277800078",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.4105777,
+          42.516058
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "covered": "no",
+        "@id": "node/14278201058",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.4106301,
+          42.5179646
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "covered": "no",
+        "@id": "node/14278201059",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.140029,
+          42.3912653
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "capacity": "2",
+        "covered": "yes",
+        "@id": "node/14281865124",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1155591,
+          42.3878751
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14287631971",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1107119,
+          42.3588497
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "covered": "no",
+        "@id": "node/14287795417",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0903773,
+          42.3714453
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "10",
+        "covered": "yes",
+        "@id": "node/14288025399",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1093358,
+          42.3808981
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "capacity": "4",
+        "covered": "yes",
+        "@id": "node/14288074232",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1406513,
+          42.384359
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "10",
+        "covered": "no",
+        "@id": "node/14293546977",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1396452,
+          42.3849406
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "28",
+        "covered": "no",
+        "@id": "node/14293574955",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1390978,
+          42.3857705
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "covered": "no",
+        "@id": "node/14293588147",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1501449,
+          42.3901389
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "10",
+        "covered": "no",
+        "@id": "node/14293784650",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.148921,
+          42.3893114
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "10",
+        "covered": "no",
+        "@id": "node/14293787364",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1507069,
+          42.3927012
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "10",
+        "covered": "no",
+        "@id": "node/14293802321",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1504589,
+          42.3936092
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14293805382",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1466947,
+          42.390893
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "@id": "node/14293825040",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.146014,
+          42.3912279
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "covered": "no",
+        "@id": "node/14293827948",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1464503,
+          42.3908751
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "@id": "node/14293838864",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1465718,
+          42.3908807
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "@id": "node/14293838945",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1433849,
+          42.3898853
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "covered": "no",
+        "@id": "node/14293845581",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1431324,
+          42.3900388
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14293846088",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1445722,
+          42.3889974
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "covered": "yes",
+        "@id": "node/14293849541",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1403108,
+          42.3909723
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "capacity": "2",
+        "covered": "yes",
+        "@id": "node/14293858635",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1403741,
+          42.3908918
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "capacity": "2",
+        "covered": "yes",
+        "@id": "node/14293863607",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0983061,
+          42.3823301
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14295213972",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0985522,
+          42.382518
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14295250425",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0997833,
+          42.3814455
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14295257422",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.099506,
+          42.3814048
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14295262765",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0990532,
+          42.3830923
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14295293305",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0979963,
+          42.3871962
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "covered": "no",
+        "@id": "node/14295293306",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1023769,
+          42.3903033
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "covered": "no",
+        "@id": "node/14295295917",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0984094,
+          42.381685
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14295298422",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0982214,
+          42.3824831
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14295304642",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0983037,
+          42.3873569
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "4",
+        "covered": "no",
+        "@id": "node/14295314393",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1042173,
+          42.3912325
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "covered": "no",
+        "@id": "node/14295316795",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0680333,
+          42.2725156
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "1",
+        "covered": "no",
+        "@id": "node/14297064592",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0684083,
+          42.2723463
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "1",
+        "covered": "no",
+        "@id": "node/14297105396",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0677639,
+          42.2737286
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "1",
+        "covered": "no",
+        "@id": "node/14297246944",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0133979,
+          42.3382832
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "5",
+        "covered": "no",
+        "@id": "node/14297399321",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1287937,
+          42.2867617
+        ]
+      },
+      "properties": {
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "4",
+        "colour": "black",
+        "covered": "no",
+        "fee": "no",
+        "image": "https://commons.wikimedia.org/wiki/File%3A2_lollypop_bike_racks_at_Rozzie_center.jpg",
+        "lit": "yes",
+        "operator": "City of Boston",
+        "operator:type": "public",
+        "wikimedia_commons": "https://commons.wikimedia.org/wiki/File%3A2_lollypop_bike_racks_at_Rozzie_center.jpg",
+        "@id": "node/14297734202",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1113707,
+          42.3612857
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14304710997",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1118876,
+          42.3608663
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14304779034",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.1084127,
+          42.1148785
+        ]
+      },
+      "properties": {
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "fee": "no",
+        "operator": "Town of Sturbridge",
+        "operator:type": "public",
+        "operator:wikidata": "Q3976365",
+        "@id": "node/14304898618",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.8892975,
+          42.2426892
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "@id": "node/14307797717",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.140014,
+          42.3422485
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "@id": "node/14307875884",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0402036,
+          42.3869848
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "@id": "node/14331764141",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0626297,
+          42.3218988
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14332014598",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0626149,
+          42.3218782
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14332064509",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0626876,
+          42.3219852
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "@id": "node/14332196942",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0626736,
+          42.3219717
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "@id": "node/14332198469",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0626592,
+          42.3219546
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "@id": "node/14332207611",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0626546,
+          42.3219283
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14332209343",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.6268385,
+          42.3177403
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "bollard",
+        "capacity": "10",
+        "covered": "no",
+        "@id": "node/14332377841",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1124997,
+          42.4001009
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14337432891",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1122543,
+          42.4009476
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "4",
+        "covered": "yes",
+        "@id": "node/14337462954",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1122579,
+          42.3998613
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14337462955",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1127303,
+          42.4002117
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "covered": "no",
+        "@id": "node/14337469525",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1139031,
+          42.4032201
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "safe_loops",
+        "capacity": "20",
+        "covered": "yes",
+        "@id": "node/14337471901",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1118474,
+          42.3998752
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14337478501",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1121516,
+          42.3999636
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14337478901",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.109805,
+          42.3687828
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "covered": "no",
+        "@id": "node/14338630638",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1105594,
+          42.3690299
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14338657554",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1111734,
+          42.3692609
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14338755970",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1145675,
+          42.3714746
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14338755989",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1099306,
+          42.3688279
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14338760451",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1135056,
+          42.3705976
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14338771911",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1141695,
+          42.3711566
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14338771912",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1110138,
+          42.3692052
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14338774683",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1126224,
+          42.3697938
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14338774684",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1135975,
+          42.3706648
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14338774699",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1129977,
+          42.3699252
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "covered": "no",
+        "@id": "node/14338778457",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1132286,
+          42.3703884
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14338778458",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1137369,
+          42.3708761
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14338778459",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1143112,
+          42.3712673
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14338778460",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1106379,
+          42.369067
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14338778502",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1119192,
+          42.3695329
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14338778504",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1146003,
+          42.3717899
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "16",
+        "covered": "yes",
+        "@id": "node/14338778652",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1120129,
+          42.3695654
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14338781427",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1145088,
+          42.3714293
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14338781452",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1130733,
+          42.3699617
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "4",
+        "covered": "no",
+        "@id": "node/14338784664",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1135443,
+          42.3706208
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14338792518",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1131679,
+          42.3703545
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14338793281",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1145039,
+          42.3718945
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "16",
+        "covered": "yes",
+        "@id": "node/14338795069",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1136997,
+          42.3722675
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "10",
+        "covered": "no",
+        "@id": "node/14338849262",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.112387,
+          42.3772409
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "covered": "no",
+        "@id": "node/14338862064",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1134011,
+          42.37337
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "10",
+        "covered": "no",
+        "@id": "node/14338863898",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1138541,
+          42.3737379
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "14",
+        "covered": "no",
+        "@id": "node/14338863899",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1138746,
+          42.3750982
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "4",
+        "covered": "no",
+        "@id": "node/14338871881",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1141124,
+          42.3728566
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "14",
+        "covered": "no",
+        "@id": "node/14338882602",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1139022,
+          42.3744023
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "3",
+        "covered": "no",
+        "@id": "node/14338886390",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1140615,
+          42.3719688
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "4",
+        "covered": "no",
+        "@id": "node/14338886401",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1138753,
+          42.3755289
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "handlebar_holder",
+        "capacity": "30",
+        "covered": "no",
+        "@id": "node/14338886413",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1150829,
+          42.3720497
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "covered": "no",
+        "@id": "node/14338890022",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1150256,
+          42.3721255
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "covered": "no",
+        "@id": "node/14338890023",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1136776,
+          42.3722928
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "10",
+        "covered": "no",
+        "@id": "node/14338890025",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1146724,
+          42.3727669
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "covered": "no",
+        "@id": "node/14338890103",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1137647,
+          42.3743818
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "covered": "no",
+        "@id": "node/14338892936",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.113983,
+          42.374421
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "16",
+        "covered": "no",
+        "@id": "node/14338902926",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1147025,
+          42.3728074
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "covered": "no",
+        "@id": "node/14338904047",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1122013,
+          42.3766629
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "20",
+        "covered": "no",
+        "@id": "node/14338904058",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1137554,
+          42.3750923
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "4",
+        "covered": "no",
+        "@id": "node/14338907311",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1129414,
+          42.3764979
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "10",
+        "covered": "no",
+        "@id": "node/14338919000",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.113769,
+          42.3755401
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "handlebar_holder",
+        "capacity": "20",
+        "covered": "yes",
+        "@id": "node/14338921801",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1125436,
+          42.377223
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "covered": "no",
+        "@id": "node/14338928205",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1120657,
+          42.3771938
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "10",
+        "covered": "no",
+        "@id": "node/14338933813",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1120845,
+          42.3771666
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "covered": "no",
+        "@id": "node/14338934815",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1194952,
+          42.3852786
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14338975476",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1195588,
+          42.3845108
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14338980827",
         "@type": "node"
       }
     },
@@ -95726,6 +97970,8 @@
       },
       "properties": {
         "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "covered": "no",
         "@id": "way/1415891126",
         "@type": "way"
       }
