@@ -88939,6 +88939,7 @@
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
         "capacity": "40",
+        "covered": "yes",
         "@id": "node/14095906026",
         "@type": "node"
       }
@@ -89195,6 +89196,7 @@
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
         "capacity": "6",
+        "covered": "no",
         "@id": "node/14095906041",
         "@type": "node"
       }
