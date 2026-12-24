@@ -17,10 +17,14 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
+from dotenv import load_dotenv
+
+load_dotenv()
+
 # Environment variable holding a private Overpass instance URL (self-hosted, or a
 # public one that needs an API key in the URL). When set, it is tried before the
 # public endpoints below, which remain as fallback.
-PRIMARY_ENDPOINT_ENV_VAR = "OVERPASS_PRIMARY_URL"
+PRIMARY_ENDPOINT_ENV_VAR = f'https://api.overpass.ch/v1/{os.getenv("OVERPASS_CH")}/interpreter'
 
 PUBLIC_OVERPASS_ENDPOINTS = [
     "https://overpass-api.de/api/interpreter",
@@ -149,7 +153,7 @@ def check_data_freshness(data, endpoint, max_lag_hours):
 
     try:
         data_time = datetime.fromisoformat(timestamp_str.replace("Z", "+00:00"))
-        now = datetime.now(timezone.utc)
+        now = datetime.now(timezone.UTC)
         lag_hours = (now - data_time).total_seconds() / 3600
         return lag_hours <= max_lag_hours, lag_hours, timestamp_str
     except (ValueError, TypeError):
@@ -574,7 +578,7 @@ def check_feature_drop(new_count, output_path, threshold):
         return
 
     if old_count == 0:
-        print(f"Existing file has 0 features, skipping reduction check.")
+        print("Existing file has 0 features, skipping reduction check.")
         return
 
     drop_pct = ((old_count - new_count) / old_count) * 100
