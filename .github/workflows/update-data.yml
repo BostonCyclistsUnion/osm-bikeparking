@@ -29,6 +29,11 @@ jobs:
           cache: 'pip' # caching pip dependencies
       - run: pip install -r requirements.txt
 
+      - name: Create .env file
+        run: |
+          touch .env
+          echo OVERPASS_CH = ${{ secrets.OVERPASS_CH }} >> .env
+
       - name: Fetch and convert data
         run: python3 locateFeatures.py
         env:
