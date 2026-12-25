@@ -17,8 +17,8 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
+# Uncomment these for local testing with environment variables
 # from dotenv import load_dotenv
-
 # load_dotenv()
 
 # Environment variable holding a private Overpass instance URL (self-hosted, or a
