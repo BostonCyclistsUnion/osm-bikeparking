@@ -17,14 +17,14 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
-from dotenv import load_dotenv
+# from dotenv import load_dotenv
 
-load_dotenv()
+# load_dotenv()
 
 # Environment variable holding a private Overpass instance URL (self-hosted, or a
 # public one that needs an API key in the URL). When set, it is tried before the
 # public endpoints below, which remain as fallback.
-PRIMARY_ENDPOINT_ENV_VAR = f'https://api.overpass.ch/v1/{os.getenv("OVERPASS_CH")}/interpreter'
+PRIMARY_ENDPOINT_ENV_VAR = "OVERPASS_PRIMARY_URL"
 
 PUBLIC_OVERPASS_ENDPOINTS = [
     "https://overpass-api.de/api/interpreter",
@@ -75,6 +75,7 @@ def build_endpoint_list():
     primary = os.environ.get(PRIMARY_ENDPOINT_ENV_VAR, "").strip()
 
     if not primary:
+        print('No primary endpoint, using public list')
         return public
 
     parsed = urllib.parse.urlparse(primary)
