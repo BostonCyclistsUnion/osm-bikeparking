@@ -153,7 +153,7 @@ def check_data_freshness(data, endpoint, max_lag_hours):
 
     try:
         data_time = datetime.fromisoformat(timestamp_str.replace("Z", "+00:00"))
-        now = datetime.now(timezone.UTC)
+        now = datetime.now(timezone.utc)
         lag_hours = (now - data_time).total_seconds() / 3600
         return lag_hours <= max_lag_hours, lag_hours, timestamp_str
     except (ValueError, TypeError):
