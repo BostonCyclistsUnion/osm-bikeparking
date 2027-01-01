@@ -35497,6 +35497,7 @@
         "capacity": "4",
         "covered": "no",
         "fee": "no",
+        "mapillary": "1353760026259223",
         "@id": "node/10830361228",
         "@type": "node"
       }
@@ -41643,6 +41644,7 @@
         "capacity": "2",
         "covered": "no",
         "fee": "no",
+        "mapillary": "811419811603228",
         "@id": "node/11384883272",
         "@type": "node"
       }
@@ -100034,6 +100036,60 @@
         "check_date:capacity": "2026-12-27",
         "covered": "no",
         "@id": "node/14530772110",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.9377073,
+          42.5679217
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "no",
+        "@id": "node/14537760754",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.9361313,
+          42.5663164
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "4",
+        "covered": "no",
+        "@id": "node/14537871740",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.9359931,
+          42.566212
+        ]
+      },
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "4",
+        "covered": "no",
+        "@id": "node/14537872249",
         "@type": "node"
       }
     },
